@@ -1,0 +1,14 @@
+[project]
+name = "general_compiler"
+version = "0.1.0"
+description = "General-purpose compiler in Python"
+requires-python = ">=3.10"
+
+[project.scripts]
+compiler = "compiler.cli:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+addopts = "-q"
